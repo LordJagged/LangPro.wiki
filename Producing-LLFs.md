@@ -1,4 +1,4 @@
-In case you are interested in logical forms used by the prover, you can obtain them from CCG derivations.
+In case you are interested in logical forms, called Lambda Logical Forms (LLFs), used by the prover, you can obtain them from CCG derivations.
 After you get into the prolog environment by:
 ```
 swipl -f main.pl -l ccg_sen_d/SICK_trial_ccg.pl ccg_sen_d/SICK_trial_sen.pl
