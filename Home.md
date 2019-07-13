@@ -1,4 +1,5 @@
 # LangPro: Natural Language Theorem Prover
+
 LangPro is a tableau-based theorem prover for natural logic and language.
 See the [online demo](http://h2770688.stratoserver.net/).
 <!-- (http://naturallogic.pro/langpro). -->
