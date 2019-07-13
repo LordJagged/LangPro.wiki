@@ -13,8 +13,9 @@ ____________    ________             ___________      ________________________  
 ```
 If you use the theorem prover please cite [Abzianidze (2017)](#emnlp_demo_paper)
 * For research matters see [References](#references)
-* [Quick usage of LangPro](#running-the-prover)
-* [Quickly get LLFs](#obtaining-lambda-logical-forms)
+* [Using the prover](https://github.com/kovvalsky/LangPro/wiki/Using-the-prover)
+* [Producing LLFs](https://github.com/kovvalsky/LangPro/wiki/Producing-LLFs)
+* [References](https://github.com/kovvalsky/LangPro/wiki/References)
 
 
 
