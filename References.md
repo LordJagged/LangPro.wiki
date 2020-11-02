@@ -1,15 +1,14 @@
-Proposal to use a tableau system for natural logic:
-
-* R. Muskens (2010): [An Analytic Tableau System for Natural Logic](http://link.springer.com/chapter/10.1007/978-3-642-14287-1_11). LNCS, Vol. 6042, Springer.
-
-***
-
 Implementation and description of the theorem prover LangPro. Performance of LangPro on the SICK and FraCaS datasets:
 * L. Abzianidze (2020): [Learning as Abduction: Trainable Natural Logic Theorem Prover for Natural Language Inference](https://arxiv.org/abs/2010.15909). Accepted at &ast;SEM.
 * L. Abzianidze (2017): [LangPro: Natural Language Theorem Prover](https://aclanthology.info/pdf/D/D17/D17-2020.pdf). EMNLP.
 * L. Abzianidze (2016a): [Natural Solution to FraCaS Entailment Problems](https://aclweb.org/anthology/S/S16/S16-2007.pdf). &ast;SEM.
 * L. Abzianidze (2016b): [A Natural proof System for Natural Language](https://pure.uvt.nl/portal/files/14858339/Abzianidze_Natural_20_01_2017.pdf), PhD thesis, Tilburg University.
 * L. Abzianidze (2015): [A Tableau Prover for Natural Logic and Language](http://www.aclweb.org/anthology/D15-1296.pdf). EMNLP.
+
+***
+
+Proposal to use a tableau system for natural logic:
+* R. Muskens (2010): [An Analytic Tableau System for Natural Logic](http://link.springer.com/chapter/10.1007/978-3-642-14287-1_11). LNCS, Vol. 6042, Springer.
 
 ***
 
