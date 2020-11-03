@@ -8,5 +8,39 @@ For example, given an NLI problem:
 `No person is touching a domestic animal` ENTAILMENT `There is no girl who is petting a cow`  
 abduction allows to infer and learn that `cow` is a `domestic animal`.
 
-## Replicating the results of [Learning as abduction](https://arxiv.org/abs/2010.15909) 
+# Replicating the results of the [Learning as abduction](https://arxiv.org/abs/2010.15909) paper 
   
+## Required
+
+* [produce](https://github.com/texttheater/produce), a Make-like tool with python support 👍  
+OR discover the commands in `results/starSEM_2020/produce.ini`, (not recommended 👎)
+* [LangPro](https://github.com/kovvalsky/LangPro), obviously
+* [DepCCG](https://github.com/masashi-y/depccg), [EasyCCG](https://github.com/mikelewis0/easyccg), and [C&C](https://github.com/chrzyki/candc) (not the easiet route 👎)  
+OR simply use already parsed and prolog-formatted SICK sentences found in `results/starSEM_2020/ccg_sen/` and `ccg_sen_d/` 👍
+
+## Naming conventions
+
+**Data parts and parsers**
+
+* `T`, `D`, and `E` stand for SICK-train (as `T`raining), SICK-trail (as `D`evelopment), and SICK-test (as `E`valuation), respectively.
+* `ccg` denotes CCG derivations obtained from C&C with the rebanked model.
+* `eccg` denotes CCG derivations from EasyCCG with the standard model.
+* `depccg.trihf.sep` denotes CCG derivations from DepCCG with the standard triheadfirst model, where each SICK sentence is parsed separately.
+the DepCCG derivations use EasyCCG lemmatizer and the C&C named entity recognizer.
+This decision is not the best for performance but makes the settings comparable to [Yanaka et al. (2018)](https://www.aclweb.org/anthology/N18-1069/). 
+
+**Theorem proving parameters**
+
+* `-k` excludes the hand-crafted lexical relations.
+* `rN` sets rule application limit to `N`.
+* `cN` makes use of `N` threads for concurrent theorem proving. `c0` uses all available threads.
+* `w3` uses WordNet relations: synonymy, hypernymy/hyponymy, similar, derivation, and antonymy.
+* `al` forces alignment of indefinite NPs (like `a man`).
+* `ch` does consistency checking for sentences before proving relations.
+
+**Abduction parameters**
+
+* `ab` builds a tableau tree for non-aligned LLFs only if the one for aligned LLFs fails.
+* `p123` considers only terms of length 1, 2, or 3.
+* `cKB` check consistency of abduced relations wrt KB.
+* `cT` check comparability of terms in the abduced relations.
