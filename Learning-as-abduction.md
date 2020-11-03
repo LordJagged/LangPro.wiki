@@ -9,6 +9,13 @@ For example, given an NLI problem:
 abduction allows to infer and learn that `cow` is a `domestic animal`.
 
 # Replicating the results of the [Learning as abduction](https://arxiv.org/abs/2010.15909) paper 
+
+## Simple shortcut
+
+If you are only interested in the files with predictions for the SICK problems,
+these files can be found in `results/starSEM_2020/TE/`.
+Continue reading this to understand what each file is containing in this directory.
+
   
 ## Required
 
