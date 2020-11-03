@@ -8,6 +8,7 @@ For example, given an NLI problem:
 `No person is touching a domestic animal` ENTAILMENT `There is no girl who is petting a cow`  
 abduction allows to infer and learn that `cow` is a `domestic animal`.
 
+
 # Replicating the results of the [Learning as abduction](https://arxiv.org/abs/2010.15909) paper 
 
 ## Output files
