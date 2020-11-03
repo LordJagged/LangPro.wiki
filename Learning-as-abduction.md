@@ -15,7 +15,7 @@ abduction allows to infer and learn that `cow` is a `domestic animal`.
 
 If you are only interested in the files with predictions for the SICK problems,
 these files can be found in `results/starSEM_2020/TE/`.
-Continue reading this to understand what each file is containing in this directory.
+`.log` files contain stdout of abduction and evaluation, while `.ans.T` and `.ans.E` contain predictions for SICK-train&trial and SICK-test, respectively. 
 
   
 ## Required
@@ -68,16 +68,7 @@ First, the prover is trained on `TD` (SICK-train & trail) via abduction, and the
 Training on `T+D` and evaluation on `E` is signified by `TD_E/`.
 
 
-The command creates five files: `*.log` contains stdout and stderr, `*.ans_KB.pl` lists the learned set of relations, and `*.ans.E` and `.ans.T` contain <problem ID, predicted label> pairs.
-
-```
-ls results/starSEM_2020/TE/ccg/TD_E/al,ch,w3,-k,r50,c0_ab,ch,cKB,cT,p123*
-results/starSEM_2020/TE/ccg/TD_E/al,ch,w3,-k,r50,c0_ab,ch,cKB,cT,p123.ans
-results/starSEM_2020/TE/ccg/TD_E/al,ch,w3,-k,r50,c0_ab,ch,cKB,cT,p123.ans.E
-results/starSEM_2020/TE/ccg/TD_E/al,ch,w3,-k,r50,c0_ab,ch,cKB,cT,p123.ans_KB.pl
-results/starSEM_2020/TE/ccg/TD_E/al,ch,w3,-k,r50,c0_ab,ch,cKB,cT,p123.ans.T
-results/starSEM_2020/TE/ccg/TD_E/al,ch,w3,-k,r50,c0_ab,ch,cKB,cT,p123.log
-```
+The command creates following files in `results/starSEM_2020/TE/ccg/TD_E`: `*.log` contains stdout and stderr, `*.ans_KB.pl` lists the learned set of relations, and `*.ans.E` and `.ans.T` contain <problem ID, predicted label> pairs.
 
 To run the abductive learning for derivations produced by other parsers, replace `ccg` with `eccg` or `depccg.trihf.sep` in the above command.
 
@@ -85,8 +76,9 @@ To run the abductive learning for derivations produced by other parsers, replace
 
 The scores of training and evaluation can be found in `*.log` and also obtained via running the evaluation script on predicted labels:
 ```
-python3 python/evaluate.py --sys results/starSEM_2020/TE/ccg/TD_E/al,ch,w3,-k,r50,c0_ab,ch,cKB,cT,p123.ans.E  --gld SICK_dataset/SICK_test_annotated.txt 
+python3 python/evaluate.py --sys results/starSEM_2020/TE/ccg/TD_E/al,ch,w3,-k,r800,c20_ab,ch,cKB,cT,p123.ans.E  --gld SICK_dataset/SICK_test_annotated.txt
 ```
 Evaluate aggregated predictions from different CCG parser-based LangPro versions as:
 ```
-python3 python/evaluate.py --sys results/starSEM_2020/TE/ccg/TD_E/al,ch,w3,-k,r50,c0_ab,ch,cKB,cT,p123.ans.E  results/starSEM_2020/TE/eccg/TD_E/al,ch,w3,-k,r50,c0_ab,ch,cKB,cT,p123.ans.E  results/starSEM_2020/TE/depccg.trihf.sep/TD_E/al,ch,w3,-k,r50,c0_ab,ch,cKB,cT,p123.ans.E  --gld SICK_dataset/SICK_test_annotated.txt --hybrid
+python3 python/evaluate.py --sys results/starSEM_2020/TE/ccg/TD_E/al,ch,w3,-k,r800,c20_ab,ch,cKB,cT,p123.ans.E results/starSEM_2020/TE/eccg/TD_E/al,ch,w3,-k,r800,c20_ab,ch,cKB,cT,p123.ans.E results/starSEM_2020/TE/depccg.trihf.sep/TD_E/al,ch,w3,-k,r800,c20_ab,ch,cKB,cT,p123.ans.E   --gld SICK_dataset/SICK_test_annotated.txt  --hybrid
+```
