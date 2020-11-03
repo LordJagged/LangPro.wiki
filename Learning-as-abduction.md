@@ -80,7 +80,7 @@ results/starSEM_2020/TE/ccg/TD_E/al,ch,w3,-k,r50,c0_ab,ch,cKB,cT,p123.log
 
 To run the abductive learning for derivations produced by other parsers, replace `ccg` with `eccg` or `depccg.trihf.sep` in the above command.
 
-## Evaluation scores
+## Scores
 
 The scores of training and evaluation can be found in `*.log` and also obtained via running the evaluation script on predicted labels:
 ```
