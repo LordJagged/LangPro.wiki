@@ -12,12 +12,5 @@ ____________    ________             ___________      ________________________  
 |Hypothesis|--->|Parser|------------>|Generator|----->|  for Natural Logic   |--->|relation|
 ‾‾‾‾‾‾‾‾‾‾‾‾    ‾‾‾‾‾‾‾‾             ‾‾‾‾‾‾‾‾‾‾‾      ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾    ‾‾‾‾‾‾‾‾‾‾ 
 ```
-If you use the theorem prover please cite [Abzianidze (2017)](#emnlp_demo_paper)
-
-* [Using the prover](https://github.com/kovvalsky/LangPro/wiki/Using-the-prover)
-* [Producing LLFs](https://github.com/kovvalsky/LangPro/wiki/Producing-LLFs)
-* [References](https://github.com/kovvalsky/LangPro/wiki/References)
-
-
-
+If you use the theorem prover please cite [Abzianidze (2017)](#emnlp_demo_paper).
 
