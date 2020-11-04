@@ -11,6 +11,9 @@ abduction allows to infer and learn that `cow` is a `domestic animal`.
 
 # Replicating the results of the [Learning as Abduction](https://arxiv.org/abs/2010.15909) paper 
 
+The following instructions were tested for a [commit](https://github.com/kovvalsky/LangPro/tree/starSEM-20) tagged with `starSEM-20`.
+ 
+
 ## Output files
 
 If you are only interested in the files with predictions for the SICK problems,
