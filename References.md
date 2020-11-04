@@ -1,4 +1,5 @@
-Implementation and description of the theorem prover LangPro. Performance of LangPro on the SICK and FraCaS datasets:
+Introduction to Natural Tableau and implementation and description of the Natural Tableau-based theorem prover LangPro. Performance of LangPro on the SICK and FraCaS datasets. Using abduction to learn from data.
+
 * L. Abzianidze (2020): [Learning as Abduction: Trainable Natural Logic Theorem Prover for Natural Language Inference](https://arxiv.org/abs/2010.15909). Accepted at &ast;SEM.
 * L. Abzianidze (2017): [LangPro: Natural Language Theorem Prover](https://aclanthology.info/pdf/D/D17/D17-2020.pdf). EMNLP.
 * L. Abzianidze (2016a): [Natural Solution to FraCaS Entailment Problems](https://aclweb.org/anthology/S/S16/S16-2007.pdf). &ast;SEM.
