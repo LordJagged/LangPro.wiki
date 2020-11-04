@@ -9,7 +9,7 @@ For example, given an NLI problem:
 abduction allows to infer and learn that `cow` is a `domestic animal`.
 
 
-# Replicating the results of the [Learning as abduction](https://arxiv.org/abs/2010.15909) paper 
+# Replicating the results of the [Learning as Abduction](https://arxiv.org/abs/2010.15909) paper 
 
 ## Output files
 
