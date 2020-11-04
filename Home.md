@@ -12,5 +12,5 @@ ____________    ________             ___________      ________________________  
 |Hypothesis|--->|Parser|------------>|Generator|----->|  for Natural Logic   |--->|relation|
 ‾‾‾‾‾‾‾‾‾‾‾‾    ‾‾‾‾‾‾‾‾             ‾‾‾‾‾‾‾‾‾‾‾      ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾    ‾‾‾‾‾‾‾‾‾‾ 
 ```
-If you use the theorem prover please cite [Abzianidze (2017)](#emnlp_demo_paper).
+If you use the theorem prover, please cite [Abzianidze (2017)](#emnlp_demo_paper).
 
