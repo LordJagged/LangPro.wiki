@@ -100,7 +100,7 @@ The theorem prover has several parameters (see `main.pl`). Part of these paramet
 * strong alignment of LLFs (align all, `aall/0`),
 * check consistency of each sentence `constchck/0`.
 
-To run the theorem prover with the optimal set of parameters for SICK (according to [Abzianidze (2016b)](#phd_thesis)), run: 
+To run the theorem prover with the optimal set of parameters for SICK (according to [Abzianidze (2016b)](https://research.tilburguniversity.edu/en/publications/a-natural-proof-system-for-natural-language)), run: 
 ```
 parList([aall, wn_ant, wn_sim, wn_der, constchck, allInt, ral(800), waif('file_with_answers_inside.txt')]), entail_all.
 ```
